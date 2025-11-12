@@ -1,0 +1,138 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: linear-gradient(#dbeafe);
+  color: #1e3a8a;
+  text-align: center;
+}
+
+header {
+  background-color: #93c5fd;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8em;
+  color: #1e40af;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #1e3a8a;
+  background: #bfdbfe;
+  padding: 10px 20px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  background-color: #60a5fa;
+  color: white;
+  box-shadow: 0 0 10px #93c5fd;
+}
+
+/* Contenido */
+.contenido {
+  padding: 40px 20px;
+}
+
+h2 {
+  color: #1e40af;
+  margin-bottom: 20px;
+}
+
+/* Galería */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(4, 2fr);
+  gap: 15px;
+  padding: 10px;
+}
+.galeria img {
+  transition: transform 0.8s ease-in-out; 
+  transform-origin: center; 
+}
+
+.galeria img.rotar {
+  transform: rotate(180deg);
+}
+
+
+.galeria {
+  perspective: 800px;
+}
+
+.galeria img {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 10px;
+  transition: transform 0.8s ease-in-out;
+  transform-origin: center;
+  backface-visibility: hidden;
+}
+
+.galeria img:hover {
+  transform: rotate(180deg);
+}
+
+/* Videos */
+.videos video {
+  width: 300px;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.contacto {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 30px 20px;
+}
+
+.contacto .info {
+  max-width: 400px;
+  text-align: left;
+}
+
+.contacto h2 {
+  color: #1e40af;
+  margin-bottom: 10px;
+}
+
+.contacto .datos p {
+  margin: 8px 0;
+  font-size: 1em;
+}
+
+.contacto .datos a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.contacto .datos a:hover {
+  text-decoration: underline;
+  color: #1d4ed8;
+}
+
+.mapa iframe {
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
